@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-indigo-600 px-4 py-2 font-semibold text-white hover:bg-indigo-700;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-300 px-4 py-2 outline-none focus:border-indigo-500;
+  }
+}

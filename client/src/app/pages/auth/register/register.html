@@ -1,0 +1,25 @@
+<div class="flex min-h-screen items-center justify-center bg-slate-100 p-6">
+  <div class="w-full max-w-md rounded-3xl bg-white p-8 shadow-xl">
+    <h1 class="text-center text-3xl font-bold text-indigo-600">
+      Create Account
+    </h1>
+
+    <div class="mt-8 space-y-4">
+    <input [(ngModel)]="name" class="input-field" placeholder="Full name" />
+<input [(ngModel)]="email" class="input-field" type="email" placeholder="Email address" />
+<input [(ngModel)]="password" class="input-field" type="password" placeholder="Password" />
+<input [(ngModel)]="course" class="input-field" placeholder="Course e.g. BSIT" />
+
+<p *ngIf="error" class="text-sm text-rose-600">{{ error }}</p>
+
+<button class="btn-primary w-full" (click)="register()">Register</button>
+    </div>
+
+    <p class="mt-6 text-center text-sm text-slate-500">
+      Already have an account?
+      <a routerLink="/login" class="font-semibold text-indigo-600">
+        Login
+      </a>
+    </p>
+  </div>
+</div>

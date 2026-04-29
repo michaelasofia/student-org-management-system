@@ -1,0 +1,28 @@
+<div class="min-h-screen bg-slate-100 p-8">
+  <h1 class="text-4xl font-bold text-slate-900">Organizations</h1>
+  <p class="mt-2 text-slate-600">Browse and manage student organizations.</p>
+
+  <div class="mt-8 grid gap-6 md:grid-cols-3">
+    <div class="rounded-2xl bg-white p-6 shadow-lg">
+      <h2 class="text-xl font-bold text-indigo-600">JPCS</h2>
+      <p class="mt-2 text-slate-600">Junior Philippine Computer Society</p>
+      <button class="mt-5 rounded-xl bg-indigo-600 px-4 py-2 text-white">Apply to Join</button>
+    </div>
+
+    <div class="rounded-2xl bg-white p-6 shadow-lg">
+      <h2 class="text-xl font-bold text-cyan-600">IT Club</h2>
+      <p class="mt-2 text-slate-600">Information Technology Student Club</p>
+      <button class="mt-5 rounded-xl bg-cyan-600 px-4 py-2 text-white">Apply to Join</button>
+    </div>
+
+    <div class="rounded-2xl bg-white p-6 shadow-lg">
+      <h2 class="text-xl font-bold text-amber-500">Code Society</h2>
+      <p class="mt-2 text-slate-600">Programming and Software Development Org</p>
+      <button class="mt-5 rounded-xl bg-amber-500 px-4 py-2 text-white">Apply to Join</button>
+    </div>
+  </div>
+</div>
+
+<button (click)="apply('JPCS')" class="mt-5 rounded-xl bg-indigo-600 px-4 py-2 text-white">Apply to Join</button>
+<button (click)="apply('IT Club')" class="mt-5 rounded-xl bg-cyan-600 px-4 py-2 text-white">Apply to Join</button>
+<button (click)="apply('Code Society')" class="mt-5 rounded-xl bg-amber-500 px-4 py-2 text-white">Apply to Join</button>

@@ -1,0 +1,27 @@
+<div class="min-h-screen bg-slate-100">
+  <aside class="fixed left-0 top-0 flex h-screen w-72 flex-col bg-slate-950 p-6 text-white">
+    <div>
+      <h1 class="text-2xl font-bold text-indigo-400">OrgSphere</h1>
+      <p class="mt-1 text-sm text-slate-400">Student Org System</p>
+
+      <nav class="mt-10 space-y-3">
+        <a routerLink="/dashboard" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Dashboard</a>
+        <a routerLink="/organizations" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Organizations</a>
+        <a routerLink="/events" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Events</a>
+        <a routerLink="/documents" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Documents</a>
+        <a routerLink="/announcements" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Announcements</a>
+        <a routerLink="/memberships" routerLinkActive="bg-indigo-600" class="block rounded-xl px-4 py-3 hover:bg-slate-800">Memberships</a>
+      </nav>
+    </div>
+
+    <button
+      (click)="logout()"
+      class="mt-auto w-full rounded-xl bg-rose-600 px-4 py-3 font-semibold text-white hover:bg-rose-700">
+      Logout
+    </button>
+  </aside>
+
+  <main class="ml-72 min-h-screen p-8">
+    <router-outlet></router-outlet>
+  </main>
+</div>

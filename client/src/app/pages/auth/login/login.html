@@ -1,0 +1,22 @@
+<div class="flex min-h-screen items-center justify-center bg-slate-100 p-6">
+  <div class="w-full max-w-md rounded-3xl bg-white p-8 shadow-xl">
+    <h1 class="text-center text-3xl font-bold text-indigo-600">OrgSphere</h1>
+    <p class="mt-2 text-center text-slate-500">Student Organization Management System</p>
+
+    <p *ngIf="error" class="mt-5 rounded-xl bg-rose-100 p-3 text-center text-sm text-rose-700">
+      {{ error }}
+    </p>
+
+    <div class="mt-8 space-y-4">
+      <input [(ngModel)]="email" class="input-field" type="email" placeholder="Email address" />
+      <input [(ngModel)]="password" class="input-field" type="password" placeholder="Password" />
+
+     <button class="btn-primary w-full" (click)="login()">Sign In</button>
+    </div>
+
+    <p class="mt-6 text-center text-sm text-slate-500">
+      Don’t have an account?
+      <a routerLink="/register" class="font-semibold text-indigo-600">Register</a>
+    </p>
+  </div>
+</div>
